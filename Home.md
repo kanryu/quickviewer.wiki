@@ -1,3 +1,3 @@
 Welcome to the quickviewer wiki!
 
-![single view](images/singleview.png)
+![single view](wiki/images/singleview.jpg)
