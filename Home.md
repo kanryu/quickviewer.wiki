@@ -2,7 +2,7 @@ Welcome to the quickviewer wiki!
 
 ## Translating languages for internationalization
 
-[translation/Spanish](translation-es)
+[translation-es](translation-es) (into Spanish)
 
 ### How to translate into other languages
 
@@ -11,3 +11,22 @@ Welcome to the quickviewer wiki!
 1. Edit all **tran=**
 1. Save the page(Edit mode:Textile)
 1. Create new issues and inform developers
+
+### Internationalization name of main language
+
+- English
+    - en
+- Japanese
+    - ja
+- Spanish
+    - es
+- Russian
+    - ru
+- French
+    - fr
+- Italian
+    - it
+- Thai
+    - th
+- Simplified Chinese
+    - cn
