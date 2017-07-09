@@ -38,3 +38,5 @@ Welcome to the quickviewer wiki!
     - tr
 - Portuguese
     - br
+- Slovak
+    - sk
