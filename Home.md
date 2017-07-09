@@ -30,3 +30,11 @@ Welcome to the quickviewer wiki!
     - th
 - Simplified Chinese
     - cn
+- German
+    - de
+- Arabic
+    - sa
+- Turkish
+    - tr
+- Portuguese
+    - pl
