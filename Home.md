@@ -37,4 +37,4 @@ Welcome to the quickviewer wiki!
 - Turkish
     - tr
 - Portuguese
-    - pl
+    - br
