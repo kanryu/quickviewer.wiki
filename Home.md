@@ -1,3 +1,6 @@
 Welcome to the quickviewer wiki!
 
-![single view](wiki/images/singleview.jpg)
+## Translating languages for internationalization
+
+[translation/Spanish](translation-es)
+
