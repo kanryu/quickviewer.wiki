@@ -2,7 +2,7 @@ Welcome to the quickviewer wiki!
 
 ## Translating languages for internationalization
 
-[translation-es](translation-es) (into Spanish)
+[translation-es](translation-es) (from English to Spanish)
 
 ### How to translate into other languages
 
