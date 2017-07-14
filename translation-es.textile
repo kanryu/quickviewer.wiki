@@ -14,7 +14,7 @@ tran=Administración de catálogo
 [section0004]
 context=CatalogWindow
 en=&View
-tran=&Visualización
+tran=&Ver
 [section0005]
 context=CatalogWindow
 en=&File
@@ -50,11 +50,11 @@ tran=Escribe una Búsqueda de palabra y Aprieta teclado de entrar
 [section0013]
 context=CatalogWindow
 en=Drop image folders here and create Catalogs.
-tran=Traslada el archivo de imagen y hace los catálogos
+tran=Traslada el archivo de imagen y hace los catálogos.
 [section0014]
 context=CatalogWindow
 en=(%1/%2) volumes listed.
-tran=(%1/%2) está en visualización
+tran=(%1/%2) está en visualización.
 [section0015]
 context=CatalogWindow
 en=Remove (Options) from Book Title
@@ -70,7 +70,7 @@ tran=Catálogo nuevo
 [section0018]
 context=DatabaseSettingDialog
 en=Name:
-tran=Nombre
+tran=Nombre:
 [section0019]
 context=DatabaseSettingDialog
 en=&SelectFolder
@@ -160,626 +160,834 @@ context=ExifDialog
 en=Rotate 270 CW
 tran=Rota izquierda a derecha de 270 grados
 [section0041]
+context=ExifDialog
+en=Strobe return light not detected
+tran=
+[section0042]
+context=ExifDialog
+en=Strobe return light detected
+tran=
+[section0043]
+context=ExifDialog
+en=Flash fired, compulsory flash mode
+tran=
+[section0044]
+context=ExifDialog
+en=Flash fired, compulsory flash mode, return light not detected
+tran=
+[section0045]
+context=ExifDialog
+en=Flash fired, compulsory flash mode, return light detected
+tran=
+[section0046]
+context=ExifDialog
+en=Flash did not fire, compulsory flash mode
+tran=
+[section0047]
+context=ExifDialog
+en=Flash did not fire, auto mode
+tran=
+[section0048]
+context=ExifDialog
+en=Flash fired, auto mode
+tran=
+[section0049]
+context=ExifDialog
+en=Flash fired, auto mode, return light not detected
+tran=
+[section0050]
+context=ExifDialog
+en=Flash fired, auto mode, return light detected
+tran=
+[section0051]
+context=ExifDialog
+en=No flash function
+tran=
+[section0052]
+context=ExifDialog
+en=Flash fired, red-eye reduction mode
+tran=
+[section0053]
+context=ExifDialog
+en=Flash fired, red-eye reduction mode, return light not detected
+tran=
+[section0054]
+context=ExifDialog
+en=Flash fired, red-eye reduction mode, return light detected
+tran=
+[section0055]
+context=ExifDialog
+en=Flash fired, compulsory flash mode, red-eye reduction mode
+tran=
+[section0056]
+context=ExifDialog
+en=Flash fired, compulsory flash mode, red-eye reduction mode, return light not detected
+tran=
+[section0057]
+context=ExifDialog
+en=Flash fired, compulsory flash mode, red-eye reduction mode, return light detected
+tran=
+[section0058]
+context=ExifDialog
+en=Flash fired, auto mode, red-eye reduction mode
+tran=
+[section0059]
+context=ExifDialog
+en=Flash fired, auto mode, return light not detected, red-eye reduction mode
+tran=
+[section0060]
+context=ExifDialog
+en=Flash fired, auto mode, return light detected, red-eye reduction mode
+tran=
+[section0061]
+context=ExifDialog
+en=BitsPerSample
+tran=
+[section0062]
+context=ExifDialog
+en=Software
+tran=
+[section0063]
+context=ExifDialog
+en=DateTime
+tran=
+[section0064]
+context=ExifDialog
+en=DateTimeOriginal
+tran=
+[section0065]
+context=ExifDialog
+en=DateTimeDigitized
+tran=
+[section0066]
+context=ExifDialog
+en=SubSecTimeOriginal
+tran=
+[section0067]
+context=ExifDialog
+en=Copyright
+tran=
+[section0068]
+context=ExifDialog
+en=ExposureTime
+tran=
+[section0069]
+context=ExifDialog
+en=ISOSpeedRatings
+tran=
+[section0070]
+context=ExifDialog
+en=ShutterSpeedValue
+tran=
+[section0071]
+context=ExifDialog
+en=ExposureBiasValue
+tran=
+[section0072]
+context=ExifDialog
+en=SubjectDistance
+tran=
+[section0073]
+context=ExifDialog
+en=FocalLength
+tran=
+[section0074]
+context=ExifDialog
+en=FocalLengthIn35mm
+tran=
+[section0075]
+context=ExifDialog
+en=MeteringMode
+tran=
+[section0076]
+context=ExifDialog
+en=Exif is empty.
+tran=
+[section0077]
 context=FolderItemModel
 en=Name
 tran=Nombre
-[section0042]
+[section0078]
 context=FolderItemModel
 en=ModifiedTime
 tran=día y hora reconducción
-[section0043]
+[section0079]
 context=FolderWindow
 en=FolderWindow
 tran=Ver a lista de archivo
-[section0044]
+[section0080]
 context=FolderWindow
 en=Current Folder
 tran=Archivo actualidad
-[section0045]
+[section0081]
 context=FolderWindow
 en=My Pictures
 tran=Mi foto
-[section0046]
+[section0082]
 context=FolderWindow
 en=Move to Home
-tran=Se mueve a archivo de Internet
-[section0047]
+tran=Vuelve al inicio
+[section0083]
 context=FolderWindow
 en=Prev
 tran=Adelante
-[section0048]
+[section0084]
 context=FolderWindow
 en=Next
 tran=Próximo
-[section0049]
+[section0085]
 context=FolderWindow
 en=To parent folder
 tran=Archivo arriba
-[section0050]
+[section0086]
 context=FolderWindow
 en=Reload
 tran=Reconducción
-[section0051]
+[section0087]
 context=FolderWindow
 en=Name
 tran=Orden de nombre
-[section0052]
+[section0088]
 context=FolderWindow
 en=Home
-tran=Archivo de Internet
-[section0053]
+tran=Inicio
+[section0089]
 context=FolderWindow
 en=ToParent
 tran=Archivo arriba
-[section0054]
+[section0090]
 context=FolderWindow
 en=Others
 tran=Otros
-[section0055]
+[section0091]
 context=FolderWindow
 en=ModifiedTime
 tran=Orden de día y hora de reconducción
-[section0056]
+[section0092]
 context=FolderWindow
 en=set the folder as Home
-tran=programa este archivo como carpeta de Internet
-[section0057]
+tran=Vuelve a carpeta de inicio
+[section0093]
 context=FolderWindow
 en=No folders or archives
 tran=No archivos o carpetas
-[section0058]
+[section0094]
 context=FolderWindow
 en=ChangeSorting
 tran=Cambio de manera de colocar
-[section0059]
+[section0095]
 context=KeyConfigDialog
 en=KeyConfig
 tran=Ajuste Entrada de teclado
-[section0060]
+[section0096]
 context=KeyConfigDialog
 en=Shortcut
 tran=Atajo
-[section0061]
+[section0097]
 context=KeyConfigDialog
 en=Key Sequence:
-tran=Escribir teclado
-[section0062]
+tran=Escribir teclado:
+[section0098]
 context=KeyConfigDialog
 en=Enter key sequence as text
 tran=Escribe en este blanco en texto o aprieta el botón de registro
-[section0063]
+[section0099]
 context=KeyConfigDialog
 en=Record
 tran=Registro
-[section0064]
+[section0100]
 context=KeyConfigDialog
 en=Reset
 tran=RESET
-[section0065]
+[section0101]
 context=KeyConfigDialog
 en=Command
 tran=Movimiento
-[section0066]
+[section0102]
 context=KeyConfigDialog
 en=Label
 tran=Explicación
-[section0067]
+[section0103]
 context=KeyConfigDialog
 en=Target
 tran=Atajo actualidad
-[section0068]
+[section0104]
 context=KeyConfigDialog
 en=Invalid key sequence.
-tran=Escribir de teclado injusticia
-[section0069]
+tran=Escribir de teclado injusticia.
+[section0105]
 context=KeyConfigDialog
 en=Key sequence has potential conflicts.
-tran=Compitiendo con otoro atajo teclado
-[section0070]
+tran=Compitiendo con otoro atajo teclado.
+[section0106]
 context=MainWindow
 en=&File
 tran=&Archivo
-[section0071]
+[section0107]
 context=MainWindow
 en=&View
 tran=&Visualización
-[section0072]
+[section0108]
 context=MainWindow
 en=&Help
 tran=&Ayuda
-[section0073]
+[section0109]
 context=MainWindow
 en=E&xit
 tran=&Salida
-[section0074]
+[section0110]
 context=MainWindow
 en=&NextPage
 tran=&Próxima imagen
-[section0075]
+[section0111]
 context=MainWindow
 en=NextPage
 tran=Próxima imagen
-[section0076]
+[section0112]
 context=MainWindow
 en=&PrevPage
 tran=&Imagen Anterior
-[section0077]
+[section0113]
 context=MainWindow
 en=PrevPage
 tran=Imagen Anterior
-[section0078]
+[section0114]
 context=MainWindow
 en=&Fitting
-tran=&Ajuste para mostrar
-[section0079]
+tran=&Agrandamiento o Reducción de imagen automático
+[section0115]
 context=MainWindow
 en=Fitting
-tran=Ajuste para mostrar
-[section0080]
+tran=Agrandamiento o Reducción de imagen automático
+[section0116]
 context=MainWindow
 en=&Spread Viewing
-tran=&Extensión de Visualización
-[section0081]
+tran=&Vista de dos páginas
+[section0117]
 context=MainWindow
 en=Spread Viewing
-tran=Extensión de Visualización
-[section0082]
+tran=Vista de dos páginas
+[section0118]
 context=MainWindow
 en=&Fullscreen
 tran=&Pantalla completa
-[section0083]
+[section0119]
 context=MainWindow
 en=QuickViewer
 tran=QuickViewer
-[section0084]
+[section0120]
 context=MainWindow
 en=Bound on the &right side book
-tran=Visualiza a la derecha
-[section0085]
+tran=Limitar en el libro de lado derecho
+[section0121]
 context=MainWindow
 en=&Open Image Folder
 tran=&Abierta Archivo de Imagen
-[section0086]
+[section0122]
 context=MainWindow
 en=&Always open wide images as one view
 tran=&Imágenes amplia siempre abiertos como una vista
-[section0087]
+[section0123]
 context=MainWindow
 en=Can't be opened. Is there no images?
 tran=No pude abrir. ¿No hay nada imagens?
-[section0088]
+[section0124]
 context=MainWindow
 en=Open a image or archive
 tran=Abre una imagen o carpeta
-[section0089]
+[section0125]
 context=MainWindow
 en=&History
 tran=&Historia
-[section0090]
+[section0126]
 context=MainWindow
 en=&Auto load last used
 tran=Restaurar el inicio al final de la última
-[section0091]
+[section0127]
 context=MainWindow
 en=&LastPage
 tran=&Última Página
-[section0092]
+[section0128]
 context=MainWindow
 en=&FirstPage
 tran=&Primera Página
-[section0093]
+[section0129]
 context=MainWindow
 en=ShowStatus&Bar
 tran=Visualiza la barra de estatus
-[section0094]
+[section0130]
 context=MainWindow
 en=Show&PageBar
 tran=Visualiza la barra de página
-[section0095]
+[section0131]
 context=MainWindow
 en=Open &Explorer
 tran=Abre &Explorer
-[section0096]
+[section0132]
 context=MainWindow
 en=Exif &Information
 tran=Exif &Información
-[section0097]
+[section0133]
 context=MainWindow
 en=&Key Config
 tran=Ajuste escribir de teclado
-[section0098]
+[section0134]
 context=MainWindow
 en=any folder or archive is not loaded.
 tran=algún archivos o carpetas no se cargan
-[section0099]
+[section0135]
 context=MainWindow
 en=&About QuickViewer
 tran=&Sobre QuickViewer
-[section0100]
+[section0136]
 context=MainWindow
 en=Check &Version by your browser
 tran=Abre su navegador y comprueba su versión
-[section0101]
+[section0137]
 context=MainWindow
 en=N&extVolume
 tran=&Próximo volume
-[section0102]
+[section0138]
 context=MainWindow
 en=P&revVolume
 tran=&Volume anterior
-[section0103]
+[section0139]
 context=MainWindow
 en=&Navigation
 tran=&Mueve la página
-[section0104]
+[section0140]
 context=MainWindow
 en=Next only &one page
 tran=Avanza solo &Una Página
-[section0105]
+[section0141]
 context=MainWindow
 en=Prev only o&ne page
 tran=Vuelve solo &Una Página
-[section0106]
+[section0142]
 context=MainWindow
 en=ExitApplicationOrFullscreen
 tran=Cierra aplicaciones o pantalla completa
-[section0107]
+[section0143]
 context=MainWindow
 en=Show&ToolBar
 tran=Visualiza la barra de herramientas
-[section0108]
+[section0144]
 context=MainWindow
 en=Always open &first images as one view
 tran=Primera imagen abiertos como una vista
-[section0109]
+[section0145]
 context=MainWindow
 en=Show&MenuBar
 tran=Visualiza&barra de menú
-[section0110]
+[section0146]
 context=MainWindow
 en=&Clear History
 tran=&Borra el historial
-[section0111]
+[section0147]
 context=MainWindow
 en=Stay On &Top
 tran=Siemple indica este lado
-[section0112]
+[section0148]
 context=MainWindow
 en=Confirmation
 tran=Comprobación
-[section0113]
+[section0149]
 context=MainWindow
 en=Do you really want to clear the main menu?
 tran=¿No visualiza el menú principal? ¿Es verdad?
-[section0114]
+[section0150]
 context=MainWindow
 en=Press F8(default), or Show a context menu on the title bar, <br />and select <strong>'Show/Hide MainMenuBar'</strong>
 tran=Aprieta F8(default), o visualiza un contexto munú en la barra de titúlo, <br /> y selecciona <strong> 'Visualiza/Oculta de Menú principal'</strong>
-[section0115]
+[section0151]
 context=MainWindow
 en=Sh&ow/Hide MainMenuBar
 tran=Visualiza/Oculta de Menú principal
-[section0116]
+[section0152]
 context=MainWindow
 en=Are you sure you delete the image?
 tran=¿Tira esta imagen a la basura? ¿Es verdad?
-[section0117]
+[section0153]
 context=MainWindow
 en=&Shader
 tran=&Shader
-[section0118]
+[section0154]
 context=MainWindow
 en=&Maximize or Normal
 tran=&Máximo o Normal
-[section0119]
+[section0155]
 context=MainWindow
 en=&Restore Window State on next run
 tran=&Restaura Window State el próximo arranque
-[section0120]
+[section0156]
 context=MainWindow
 en=FastForward
 tran=Avance rápido
-[section0121]
+[section0157]
 context=MainWindow
 en=FastBackward
 tran=Rebobinado rápido
-[section0122]
+[section0158]
 context=MainWindow
 en=&Rotate
 tran=&Rotación de imagen
-[section0123]
+[section0159]
 context=MainWindow
 en=&SlideShow
 tran=&Presentación de diapositivas
-[section0124]
+[section0160]
 context=MainWindow
 en=LoadBookmark
 tran=importación de favoritos
-[section0125]
+[section0161]
 context=MainWindow
 en=SaveBookmark
 tran=Añadir a favoritos
-[section0126]
+[section0162]
 context=MainWindow
 en=ManageBookmarks
 tran=Administración de favoritos
-[section0127]
+[section0163]
 context=MainWindow
 en=clearBookmarks
 tran=Borra todos los favoritos
-[section0128]
+[section0164]
 context=MainWindow
 en=Bookmark Saved.
 tran=Se ha guardado el favoritos
-[section0129]
+[section0165]
 context=MainWindow
 en=ContextMenu
 tran=contexto munú
-[section0130]
+[section0166]
 context=MainWindow
 en=Bi&cubic interpolation (slow)
 tran=Interpolación bicúbica (lento)
-[section0131]
+[section0167]
 context=MainWindow
 en=&Lanczos interpolation (very slow)
 tran=&Interpolación Lanczos (muy lento)
-[section0132]
+[section0168]
 context=MainWindow
 en=&Nearest Neighbor interpolation (coarse)
 tran=&Último vecino Interpolación (alta velocidad pero tosco)
-[section0133]
+[section0169]
 context=MainWindow
 en=&Project WebPage by your browser
 tran=Visualiza la página de Internet en el navegador
-[section0134]
+[section0170]
 context=MainWindow
 en=&Catalog
 tran=&Catálogo
-[section0135]
+[section0171]
 context=MainWindow
 en=Zoom&In
 tran=Visualización agrandada
-[section0136]
+[section0172]
 context=MainWindow
 en=ZoomIn
 tran=Visualización agrandada
-[section0137]
+[section0173]
 context=MainWindow
 en=Zoom&Out
 tran=Visualización reducido
-[section0138]
+[section0174]
 context=MainWindow
 en=ZoomOut
 tran=Visualización reducido
-[section0139]
+[section0175]
 context=MainWindow
 en=Show&Catalog
 tran=Visualiza el catálogo
-[section0140]
+[section0176]
 context=MainWindow
 en=ShowCatalog
 tran=Visualiza el catálogo
-[section0141]
+[section0177]
 context=MainWindow
 en=Remove (Options) from Book Title
 tran=Quita (opciónes) a la Título de Libro
-[section0142]
+[section0178]
 context=MainWindow
 en=Remove (Options) from book title when searching
 tran=Quita (opciónes) a la título de libro cuando busca
-[section0143]
+[section0179]
 context=MainWindow
 en=CatalogViewIcon
 tran=Visualiza de lado a lado
-[section0144]
+[section0180]
 context=MainWindow
 en=CatalogViewIconNoText
 tran=Solo icono
-[section0145]
+[section0181]
 context=MainWindow
 en=CatalogViewList
 tran=Echar una mirada
-[section0146]
+[section0182]
 context=MainWindow
 en=ShowTagBar
 tran=Visualiza la barra de búsqueda de etiqueta
-[section0147]
+[section0183]
 context=MainWindow
 en=&Copy Image to clipboard
 tran=Copia imagen en tablero
-[section0148]
+[section0184]
 context=MainWindow
 en=Move Image to &Recycle Bin
 tran=Coloca la imagen en la basura
-[section0149]
+[section0185]
 context=MainWindow
 en=Copy File to clipboard
 tran=Copia archivo en tablero
-[section0150]
+[section0186]
 context=MainWindow
 en=Run your &mailer with an attachment
 tran=Adjunta este archivo y inicia el correo electrónico
-[section0151]
+[section0187]
 context=MainWindow
 en=Run your mailer with an attachment
 tran=Adjunta este archivo y inicia el correo electrónico
-[section0152]
+[section0188]
 context=MainWindow
 en=Show large &grid for long titles
 tran=Para vizualizar un título largo, tenga el bastidor grande
-[section0153]
+[section0189]
 context=MainWindow
 en=&Bilinear interpolation (fast)
 tran=&Complemento de Bilineal(rápido)
-[section0154]
+[section0190]
 context=MainWindow
 en=Show&Folder
 tran=Visualiza un archivo
-[section0155]
+[section0191]
 context=MainWindow
 en=CPU Bicubic after GPU Bilinear(standard)
 tran=CPU Bicúbica después GPU Bilineal(estándar)
-[section0156]
+[section0192]
 context=MainWindow
 en=CPU Bicubic interpolation
 tran=CPU Interpolación bicúbica
-[section0157]
+[section0193]
 context=MainWindow
 en=ShowSubfolders
 tran=También abre la imágen de subarchivo
-[section0158]
+[section0194]
 context=MainWindow
 en=ShowImages in sub folders
 tran=También abre la imágen de subarchivo
-[section0159]
+[section0195]
 context=MainWindow
 en=F&older
 tran=Archivo
-[section0160]
+[section0196]
 context=MainWindow
 en=Open volume with progress
 tran=Abre la página que abrió antes
-[section0161]
+[section0197]
 context=MainWindow
 en=ShowReadProgress
 tran=Visualiza el progreso de lectura
-[section0162]
+[section0198]
 context=MainWindow
 en=&Options Config
 tran=Programa la opción
-[section0163]
+[section0199]
 context=MainWindow
 en=Rename the image
 tran=Cambiar el nombre de la imagen
-[section0164]
+[section0200]
 context=MainWindow
 en=Don't enlarge small images on Fitting
 tran=No agrande las imágenes pequeñas en Fitting
-[section0165]
+[section0201]
+context=MainWindow
+en=All Files( *.*);;Images (*.jpg *.jpeg *.png *.tif *.tiff *.ico);;Archives( *.zip *.7z *.rar)
+tran=Todos los archivos( *.*);;Imágenes (*.jpg *.jpeg *.png *.tif *.tiff *.ico);;Archives( *.zip *.7z *.rar)
+[section0202]
+context=MainWindow
+en=Fullscreen on next run
+tran=Pantalla completa en la siguiente ejecución
+[section0203]
+context=MainWindow
+en=Show texts on Fullscreen
+tran=Mostrar textos en pantalla completa
+[section0204]
 context=MainWindowForWindows
 en=Sh&ow or Hide MainMenuBar
 tran=Visualización de menú principal/Cambia en visualizasión oculta
-[section0166]
+[section0205]
 context=ManageDatabaseDialog
 en=ManageCatalogs
 tran=Administración de catálogo
-[section0167]
+[section0206]
 context=ManageDatabaseDialog
 en=Manage a Catalog
 tran=Catálogo seleccionado
-[section0168]
+[section0207]
 context=ManageDatabaseDialog
 en=&AddNew
 tran=&Nuevo
-[section0169]
+[section0208]
 context=ManageDatabaseDialog
 en=UpdateDatabase
 tran=Actuakización
-[section0170]
+[section0209]
 context=ManageDatabaseDialog
 en=&Delete
 tran=&Eliminación
-[section0171]
+[section0210]
 context=ManageDatabaseDialog
 en=&Edit
 tran=&Redacción
-[section0172]
+[section0211]
 context=ManageDatabaseDialog
 en=Manage all Catalogs
 tran=Todos los catálogos
-[section0173]
+[section0212]
 context=ManageDatabaseDialog
 en=DeleteAll
 tran=Elimina todo
-[section0174]
+[section0213]
 context=ManageDatabaseDialog
 en=UpdateAll
 tran=Actualiza todo
-[section0175]
+[section0214]
 context=ManageDatabaseDialog
 en=Name
 tran=Nombre
-[section0176]
+[section0215]
 context=ManageDatabaseDialog
 en=Created
 tran=día y hora de hacer
-[section0177]
+[section0216]
 context=ManageDatabaseDialog
 en=Path
 tran=Archivo
-[section0178]
+[section0217]
 context=ManageDatabaseDialog
 en=Start Work
 tran=Comienza el tratamiento
-[section0179]
+[section0218]
 context=ManageDatabaseDialog
 en=Cancel Work
 tran=Cancela el tratamiento
-[section0180]
+[section0219]
 context=ManageDatabaseDialog
 en=soon
 tran=Pronto
-[section0181]
+[section0220]
 context=ManageDatabaseDialog
 en=Edit a Catalog
 tran=Redacta el catálogo
-[section0182]
+[section0221]
 context=ManageDatabaseDialog
 en=Catalog Create Cancelled
 tran=Crear un catálogo ha estado cancelado
-[section0183]
+[section0222]
 context=ManageDatabaseDialog
 en=Successed!
 tran=¡Tuvo éxito!
-[section0184]
+[section0223]
 context=ManageDatabaseDialog
 en=Creating Catalog Finished
 tran=Crear un catálogo ha estado terminado
-[section0185]
+[section0224]
 context=ManageDatabaseDialog
 en=Cancelled!
 tran=Ha cancelado
-[section0186]
+[section0225]
 context=OptionsDialog
 en=Options
 tran=Programa una opción
-[section0187]
+[section0226]
 context=OptionsDialog
 en=Increasing it makes NextVolume / PrevVolume more comfortable but increases memory consumption. 1 is appropriate for 32 bit version.
 tran=Incrementa el numero, puede mejorar el próximo volumen / volumen anterior, pero consume muchas memoria. 1 es apropiado para 32 bit versión.
-[section0188]
+[section0227]
 context=OptionsDialog
 en=Increasing the value increases the display time of one image
 tran=Incrementa el numero, incrementa el tiempo de visualización
-[section0189]
+[section0228]
 context=OptionsDialog
 en=Number of volumes managed simultaneously (Restart is required)
 tran=Número de volúmenes gestionados simultáneamente (Requiere reinicio)
-[section0190]
+[section0229]
 context=OptionsDialog
 en=SlideShow Delay (millisecond)
 tran=Retardo de diapositivas (milisegundo)
-[section0191]
+[section0230]
 context=OptionsDialog
 en=BackgroundColor
 tran=Color de fondo
-[section0192]
+[section0231]
+context=OptionsDialog
+en=Color1
+tran=Color1
+[section0232]
 context=OptionsDialog
 en=Use checkered pattern
 tran=Utilice un patrón a cuadros
-[section0193]
+[section0233]
+context=OptionsDialog
+en=Color2
+tran=Color2
+[section0234]
 context=PageContent
 en=NOT IMAGE
 tran=Archivo excepto imágenes
-[section0194]
+[section0235]
+context=QuaGzipFile
+en=QIODevice::Append is not supported for GZIP
+tran=
+[section0236]
+context=QuaGzipFile
+en=Opening gzip for both reading and writing is not supported
+tran=
+[section0237]
+context=QuaGzipFile
+en=You can open a gzip either for reading or for writing. Which is it?
+tran=
+[section0238]
+context=QuaGzipFile
+en=Could not gzopen() file
+tran=
+[section0239]
+context=QuaZIODevice
+en=QIODevice::Append is not supported for QuaZIODevice
+tran=
+[section0240]
+context=QuaZIODevice
+en=QIODevice::ReadWrite is not supported for QuaZIODevice
+tran=
+[section0241]
+context=QuaZipFile
+en=ZIP/UNZIP API error %1
+tran=
+[section0242]
+context=RenameDialog
+en=RenameDialog
+tran=Cambiar nombre de diálogo
+[section0243]
+context=RenameDialog
+en=EditFilename
+tran=Editar nombre de archivo
+[section0244]
+context=RenameDialog
+en=Filename can't be empty.
+tran=El nombre de archivo no puede estar vacío.
+[section0245]
+context=RenameDialog
+en=Rename failed. Does the same file name exist?
+tran=No se pudo cambiar el nombre. ¿Existe el mismo nombre de archivo?
+[section0246]
 context=ShortcutButton
 en=Click and type the new key sequence.
 tran=Hace clic y escribe el atajo teclado de atajo nuevo.
-[section0195]
+[section0247]
 context=ShortcutButton
 en=Stop Recording
 tran=Para el récordo
-[section0196]
+[section0248]
 context=ShortcutButton
 en=Record
 tran=Récordo
