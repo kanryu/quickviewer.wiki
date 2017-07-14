@@ -29,7 +29,7 @@ Welcome to the quickviewer wiki!
 - Thai
     - th
 - Simplified Chinese
-    - cn
+    - zh_CN
 - German
     - de
 - Arabic
