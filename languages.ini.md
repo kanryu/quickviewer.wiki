@@ -1,8 +1,8 @@
 ## Summary
 
-Language.ini is a new feature added in v0.8.3, which allows you to add new language translations without changing the program.
+**language.ini** is a new feature added in v0.8.3, which allows you to add new language translations without changing the program.
 
-If you have a new language file, copy the qm file to the 'translations' folder and open the language.ini with a text editor and add the item.
+If you have a new language file, copy the **qm** file to the **'translations'** folder and open the **language.ini** with a text editor and add the item.
 
 ## Format
 
